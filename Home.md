@@ -3,6 +3,7 @@
 ***
 
 ## All the commands:
+### Basic commands
 cat <file> : Tells the contents of a readable file.<br>
 ls:<br>
     ls (without arguments) : lists current directory (including files and other sub-directories)<br>
